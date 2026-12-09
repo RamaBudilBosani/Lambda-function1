@@ -1,0 +1,2 @@
+items = [("pen", 20), ("notebook", 60), ("eraser", 10)]
+cheapest_first = sorted(items, key=lambda item: item[1])
