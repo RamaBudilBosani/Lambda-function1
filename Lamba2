@@ -1,0 +1,4 @@
+def lambda_handler(event, context):
+    hours = event.get("hours", 0)
+    rate = event.get("rate", 500)
+    return hours * rate
